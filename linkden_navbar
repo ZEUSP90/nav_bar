@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-logo">in</div>
+
+        <div class="search-container">
+           <span class="search-icon">🔍</span>
+           <input type="text" class="search-box" placeholder="Search">
+        </div>
+
+        <ul class = "nav-items">
+            <li>
+                <a href="#" class="nav-item active">
+                    <span class="nav-icon">🏠</span>
+                    <span class="nav-label">Home</span>
+                </a>
+            </li>
+        </ul>
+
+        <li>
+            <a href="#" class="nav-item">
+              <span class="nav-icon"></span>👥</span>
+              <span class="nav-label">My Network</span>        
+            </a>
+        </li>
+
+        <! -- jobs -->
+        <li>
+            <a href="#" class = "nav-item">
+                <span class = "nav-icon">💼</span>
+                <span class= "nav-label">Jobs</span>
+            </a>
+        </li>
+
+        <!-- messaging -->
+        <li>
+            <a href="#" class="nav-item">
+               <span class="nav-icon">💬</span> 
+               <span class="nav-label">Messaging</span>
+            </a>
+        </li>
+        
+        <!-- notifications -->
+        <li>
+            <a href="#" class = "nav-item">
+                <span class = "nav-icon">🔔</span>
+                <span class = "nav-label">Notifications</span>
+                <span class = "notifications">24</span>
+            </a>
+        </li>
+        
+        <!-- profile-->
+
+        <li>
+            <a href="#" class="nav-icon profile">
+                <span class="nav-icon">👤</span>
+                <span class="nav-label">Me</span>
+            </a>
+        </li>
+
+        <li class="nav-divider"></li>
+
+        <!-- bussiness-->
+        <li>
+            <a href="#" class = "nav-item">
+                <span class="nav-icon">⊞</span>
+                <span class="nav-label">For Bussiness</span>
+            </a>
+        </li>
+        
+        <!--Premium-->
+        <li>
+            <a href="#" class="nav-item">
+                <span class="nav-label">Try Premium</span>
+            </a>
+        </li>
+    </nav>
+    
+</body>
+</html>
